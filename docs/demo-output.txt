@@ -1,0 +1,22 @@
+LedgerLens — Monthly summary
+============================================
+2026-11  income      5200.00  expenses      3615.15  net      1584.85  (9 txns)
+2026-12  income      5200.00  expenses      3381.00  net      1819.00  (8 txns)
+
+Spending by category
+--------------------------------------------
+Housing                   3600.00  (2 txns)
+Groceries                 1752.30  (2 txns)
+Shopping                   459.90  (1 txns)
+Transport                  380.50  (3 txns)
+Entertainment              278.80  (3 txns)
+Utilities                  210.35  (1 txns)
+Health                     128.00  (1 txns)
+Dining                      96.40  (1 txns)
+Education                   89.90  (1 txns)
+2x  avg 5200.00  last 2026-12-01  Salary payroll
+2x  avg -876.15  last 2026-12-03  Carrefour mercado
+2x  avg -1800.00  last 2026-12-05  Aluguel apartamento
+2x  avg -40.25  last 2026-12-07  Uber trip
+2x  avg -39.90  last 2026-12-10  Netflix
+no anomalies found

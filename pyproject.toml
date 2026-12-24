@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "ledgerlens"
+version = "1.0.0"
+description = "Local, offline personal-finance analyzer for CSV bank statements: monthly summaries, budgets, recurring charges and anomaly detection"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Marcelo Sampaio"}]
+requires-python = ">=3.10"
+keywords = ["personal-finance","csv","budget","bank-statement","offline","cli"]
+[project.scripts]
+ledgerlens = "ledgerlens.cli:main"
+[tool.setuptools.packages.find]
+include = ["ledgerlens*"]
